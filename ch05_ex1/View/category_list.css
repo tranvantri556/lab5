@@ -1,0 +1,23 @@
+hr{
+    border: 2px solid black;
+}
+
+div{
+    margin-bottom: 10px;
+    color: goldenrod;
+}
+
+h2{
+    margin-bottom: 10px;
+    color: goldenrod;
+}
+
+table{
+    border: 2px solid black;
+    border-collapse: collapse;}
+
+th, td{
+    border: 2px dashed black;
+    padding: 3px;
+    text-align: left;
+}
